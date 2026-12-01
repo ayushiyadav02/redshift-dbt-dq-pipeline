@@ -1,0 +1,26 @@
+version: 2
+
+models:
+  - name: stg_network_events
+    description: "Deduplicated network telemetry events with null node IDs filtered out."
+    columns:
+      - name: event_id
+        tests:
+          - unique
+          - not_null
+      - name: node_id
+        tests:
+          - not_null
+
+  - name: fct_regional_latency
+    description: "Hourly regional network latency rollup built incrementally."
+    columns:
+      - name: region_hour_key
+        tests:
+          - unique
+          - not_null
+      - name: region
+        tests:
+          - accepted_values:
+              arguments:
+                values: ["Northeast", "West", "Midwest", "South"]

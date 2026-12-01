@@ -1,0 +1,6 @@
+event_id,node_id,region,latency_ms,event_ts
+evt_101,node_east_1,Northeast,18.4,2026-11-28 08:00:00
+evt_101,node_east_1,Northeast,18.4,2026-11-28 08:00:00
+evt_102,node_east_2,Northeast,24.1,2026-11-28 08:05:00
+evt_103,node_west_1,West,142.7,2026-11-28 08:10:00
+evt_104,,West,19.0,2026-11-28 08:15:00

@@ -1,0 +1,16 @@
+name: "telecom_dq"
+version: "1.0.0"
+config-version: 2
+
+profile: "telecom_dq"
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+
+models:
+  telecom_dq:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
