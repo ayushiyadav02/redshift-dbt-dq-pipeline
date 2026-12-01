@@ -5,3 +5,4 @@ logs/
 *.duckdb
 *.duckdb.wal
 .DS_Store
+.user.yml
